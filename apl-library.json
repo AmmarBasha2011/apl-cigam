@@ -1,0 +1,20 @@
+{
+  "name": "cigam",
+  "package": "cigam",
+  "version": "1.0.0",
+  "title": "مكتبة cigam — مكتبة cigam للغة APL للغة APL",
+  "description": "مكتبة cigam للغة APL. كلمات عربية للغة APL تلف حزمة cigam.",
+  "entry": "cigam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cigam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cigam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cigam"
+}
