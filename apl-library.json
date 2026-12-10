@@ -3,7 +3,7 @@
  "package": "cigam",
  "version": "1.0.0",
  "title": "مكتبة cigam للغة APL",
- "description": "مكتبة cigam للغة APL. كلمات عربية للغة APL تلف حزمة cigam.",
+ "description": "التعرف على أنواع ملفات أندرويد بأسماء عربية: كشف APK وموارد ARSC.",
  "entry": "cigam_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
